@@ -1,0 +1,105 @@
+/* Reset básico e variáveis de acessibilidade */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #1a1a1a;
+  --card-bg: #f4f4f9;
+  --primary-color: #004b87;
+  --focus-outline: #ffbf47;
+  --font-size-base: 1rem;
+}
+
+/* Tema de Alto Contraste */
+body.high-contrast {
+  --bg-color: #000000;
+  --text-color: #ffff00;
+  --card-bg: #121212;
+  --primary-color: #00ffff;
+  --focus-outline: #ffffff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Atalho para leitores de tela e navegação por teclado */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--primary-color);
+  color: #ffffff;
+  padding: 8px;
+  z-index: 100;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Barra de acessibilidade */
+.accessibility-bar {
+  background-color: var(--card-bg);
+  padding: 10px 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.accessibility-bar button {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+body.high-contrast .accessibility-bar button {
+  color: #000000;
+}
+
+/* Estilos globais de foco para acessibilidade */
+button:focus, a:focus {
+  outline: 4px solid var(--focus-outline);
+  outline-offset: 2px;
+}
+
+/* Layout principal */
+header {
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background-color: var(--card-bg);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+h1, h2, h3 {
+  color: var(--primary-color);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--primary-color);
+}
