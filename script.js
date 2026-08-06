@@ -11,5 +11,5 @@ let tamanhoAtualFonte = 100;
 //Alto contraste
 
 btnContraste.addEventListener("Click",()=>{
-
+   document.bodyClassList.
  })
