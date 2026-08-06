@@ -12,4 +12,4 @@ let tamanhoAtualFonte = 100;
 
 btnContraste.addEventListener("Click",()=>{
 
-})
+ })
