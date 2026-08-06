@@ -1,73 +1,110 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Como os Animais Enxergam o Mundo - Acessibilidade</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como os Animais Enxergam o Mundo - Acessibilidade</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <a href="#conteudo-principal" class="skip-link">Ir para o conteúdo principal</a>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
 
-  <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
-    <span><strong>Acessibilidade:</strong></span>
-    <button onclick="toggleContrast()" aria-label="Alternar alto contraste">Alto Contraste</button>
-    <button onclick="changeFontSize(1)" aria-label="Aumentar tamanho do texto">A+</button>
-    <button onclick="changeFontSize(-1)" aria-label="Diminuir tamanho do texto">A-</button>
-  </div>
+    <header role="banner">
+        <div class="container">
+            <h1>Acessibilidade Visão</h1>
+            <p class="subtitle">Entendendo as percepções visuais no reino animal</p>
+            
+            <div class="accessibility-toolbar" aria-label="Ferramentas de acessibilidade">
+                <button id="btn-increase-font" aria-label="Aumentar tamanho do texto">A+</button>
+                <button id="btn-decrease-font" aria-label="Diminuir tamanho do texto">A-</button>
+                <button id="btn-toggle-contrast" aria-label="Alternar alto contraste">Alto Contraste</button>
+            </div>
+        </div>
+    </header>
 
-  <header>
-    <h1>Como os Animais Enxergam o Mundo</h1>
-  </header>
+    <main id="conteudo-principal" tabindex="-1">
+        <article class="container">
+            <header class="article-header">
+                <h2>Como os Animais Enxergam o Mundo</h2>
+            </header>
 
-  <main id="conteudo-principal">
-    
-    <section>
-      <h2>Visões Adaptadas à Sobrevivência</h2>
-      <p>Você já imaginou como seria enxergar o mundo como um cachorro, uma águia ou uma abelha? [cite: 2] Apesar de todos usarem os olhos para perceber o ambiente, cada animal enxerga de um jeito diferente[cite: 3]. Isso acontece porque, ao longo da evolução, cada espécie desenvolveu uma visão que ajuda na sua sobrevivência[cite: 4].</p>
-    </section>
+            <section aria-labelledby="intro-heading">
+                <h3 id="intro-heading" class="sr-only">Introdução</h3>
+                <p>Você já imaginou como seria enxergar o mundo como um cachorro, uma águia ou uma abelha? Apesar de todos usarem os olhos para perceber o ambiente, cada animal enxerga de um jeito diferente. Isso acontece porque, ao longo da evolução, cada espécie desenvolveu uma visão que ajuda na sua sobrevivência. Enquanto alguns precisam enxergar melhor no escuro, outros precisam ver muito longe ou até perceber cores que os seres humanos não conseguem ver. Estudar a visão dos animais é importante porque ajuda os cientistas a entender melhor como a natureza funciona e também contribui para a criação de novas tecnologias.</p>
+            </section>
 
-    <section>
-      <h2>Exemplos de Visão no Reino Animal</h2>
-      
-      <h3>Cães e Gatos</h3>
-      <p>Os cachorros não veem todas as cores como nós, enxergando principalmente tons de azul e amarelo[cite: 9]. Em compensação, conseguem perceber movimentos com facilidade e enxergam melhor em pouca luz[cite: 10]. Os gatos também possuem ótima visão noturna, aproveitando ao máximo a pouca luz disponível[cite: 12].</p>
+            <section aria-labelledby="visao-comparativa">
+                <h3 id="visao-comparativa">Adaptabilidade e Tipos de Visão</h3>
+                <p>Os seres humanos conseguem enxergar várias cores porque possuem células chamadas <strong>cones</strong>, que ficam na retina dos olhos. Mesmo assim, nossa visão tem limites. Existem tipos de luz, como a ultravioleta e a infravermelha, que nós não conseguimos enxergar, mas alguns animais conseguem.</p>
+                
+                <ul class="species-list">
+                    <li>
+                        <strong>Cães:</strong> Não veem todas as cores como nós; enxergam principalmente tons de azul e amarelo. Em compensação, conseguem perceber movimentos com mais facilidade e enxergam melhor em lugares com pouca luz, o que ajudava seus ancestrais na caça durante o amanhecer e o anoitecer.
+                    </li>
+                    <li>
+                        <strong>Gatos:</strong> Possuem ótima visão noturna. Seus olhos aproveitam melhor a pouca luz disponível, facilitando o deslocamento e a caça à noite. É por isso que seus olhos parecem brilhar ao refletirem a luz.
+                    </li>
+                    <li>
+                        <strong>Águias:</strong> Detentoras de uma das melhores visões da natureza, conseguem enxergar pequenos animais a quilômetros de distância, garantindo uma caça extremamente precisa.
+                    </li>
+                    <li>
+                        <strong>Abelhas:</strong> Enxergam a luz ultravioleta (invisível aos humanos). Muitas flores possuem marcas nessa faixa de luz indicando a localização do néctar, facilitando a busca por alimento e a polinização.
+                    </li>
+                    <li>
+                        <strong>Cobras:</strong> Percebem o calor do corpo de outros animais usando órgãos sensoriais especiais próximos aos olhos, localizando presas mesmo na escuridão total.
+                    </li>
+                </ul>
 
-      <h3>Águias</h3>
-      <p>Possuem uma das melhores visões da natureza, conseguindo enxergar pequenos animais a quilômetros de distância, o que facilita a caça[cite: 14, 15].</p>
+                <p>Esses exemplos mostram que cada animal enxerga o mundo de acordo com aquilo que precisa para sobreviver. Não existe uma visão melhor que a outra, apenas adaptações diferentes para cada ambiente e estilo de vida. Além de ajudar a entender a natureza, essas pesquisas também servem de inspiração para criar novas tecnologias. Câmeras de alta qualidade, equipamentos de visão noturna e sensores de movimento são alguns exemplos de invenções que surgiram a partir dos estudos sobre a visão dos animais.</p>
+            </section>
 
-      <h3>Abelhas</h3>
-      <p>Enxergam a luz ultravioleta, que é invisível aos humanos[cite: 17]. Marcas nas flores indicam exatamente onde está o néctar, ajudando na nutrição e na polinização[cite: 18, 19].</p>
+            <section aria-labelledby="conclusao-heading">
+                <h3 id="conclusao-heading">Conclusão</h3>
+                <p>A forma como os animais enxergam o mundo é muito diferente da nossa e mostra como a natureza é cheia de adaptações incríveis. Cada espécie desenvolveu uma visão que atende às suas necessidades, seja para caçar, fugir de predadores ou encontrar alimento. Conhecer essas diferenças ajuda a entender melhor a vida dos animais e também mostra como a ciência pode usar esse conhecimento para desenvolver novas tecnologias que melhoram o nosso dia a dia. Estudar a visão dos animais é uma maneira de aprender mais sobre a natureza e perceber que existem muitas formas diferentes de enxergar o mesmo mundo.</p>
+            </section>
 
-      <h3>Cobras</h3>
-      <p>Percebem o calor do corpo de outros animais usando órgãos especiais próximos aos olhos, localizando presas até mesmo no escuro[cite: 20, 21].</p>
-    </section>
+            <footer class="references">
+                <h3>Referências</h3>
+                <ul>
+                    <li>BRASIL ESCOLA. <em>Visão dos animais</em>. Disponível em: <a href="https://brasilescola.uol.com.br" target="_blank" rel="noopener noreferrer">https://brasilescola.uol.com.br</a>. Acesso em: 30 jun. 2026.</li>
+                    <li>MUNDO EDUCAÇÃO. <em>Visão dos animais</em>. Disponível em: <a href="https://mundoeducacao.uol.com.br" target="_blank" rel="noopener noreferrer">https://mundoeducacao.uol.com.br</a>. Acesso em: 30 jun. 2026.</li>
+                    <li>NATIONAL GEOGRAPHIC BRASIL. <em>Como os animais enxergam o mundo</em>. Disponível em: <a href="https://www.nationalgeographicbrasil.com" target="_blank" rel="noopener noreferrer">https://www.nationalgeographicbrasil.com</a>. Acesso em: 30 jun. 2026.</li>
+                </ul>
+            </footer>
+        </article>
+    </main>
 
-    <section>
-      <h2>Inspiração para a Tecnologia</h2>
-      <p>Estudar a visão dos animais serve de inspiração para criar novas tecnologias humanas, como câmeras de alta qualidade, equipamentos de visão noturna e sensores de movimento[cite: 24, 25].</p>
-    </section>
+    <footer role="contentinfo" class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 acessibilidadeVisao - Licença MIT</p>
+        </div>
+    </footer>
 
-  </main>
+    <script>
+        const btnIncrease = document.getElementById('btn-increase-font');
+        const btnDecrease = document.getElementById('btn-decrease-font');
+        const btnContrast = document.getElementById('btn-toggle-contrast');
 
-  <footer>
-    <p>Fontes de pesquisa: Brasil Escola [cite: 30], Mundo Educação [cite: 31] e National Geographic Brasil[cite: 32].</p>
-  </footer>
+        let currentFontSize = 100; // Porcentagem
 
-  <script>
-    function toggleContrast() {
-      document.body.classList.toggle('high-contrast');
-    }
+        btnIncrease.addEventListener('click', () => {
+            if (currentFontSize < 150) {
+                currentFontSize += 10;
+                document.body.style.fontSize = currentFontSize + '%';
+            }
+        });
 
-    let currentFontSize = 100;
-    function changeFontSize(direction) {
-      currentFontSize += direction * 10;
-      if (currentFontSize < 80) currentFontSize = 80;
-      if (currentFontSize > 150) currentFontSize = 150;
-      document.body.style.fontSize = currentFontSize + '%';
-    }
-  </script>
+        btnDecrease.addEventListener('click', () => {
+            if (currentFontSize > 80) {
+                currentFontSize -= 10;
+                document.body.style.fontSize = currentFontSize + '%';
+            }
+        });
 
+        btnContrast.addEventListener('click', () => {
+            document.body.classList.toggle('high-contrast');
+        });
+    </script>
 </body>
 </html>
