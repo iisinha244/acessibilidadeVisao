@@ -1,15 +1,35 @@
-//Botões
+// Botões de acessibilidade
+document.addEventListener("DOMContentLoaded", () => {
 
-const btnContraste = document.getElementByld("bnt-contraste");
-const btnAumentar = document.getElementByld("btn-aumentar-texto");
-const btnDiminuir = document.getElementByld("btn-diminuir-texto");
+    const btnContraste = document.getElementById("btn-contraste");
+    const btnAumentar = document.getElementById("btn-aumentar-texto");
+    const btnDiminuir = document.getElementById("btn-diminuir-texto");
 
-//Mudar tamanho da fonte
+    // Tamanho inicial da fonte em porcentagem
+    let tamanhoAtualFonte = 100;
 
-let tamanhoAtualFonte = 100;
+    // Função de alto contraste
+    btnContraste.addEventListener("click", () => {
+        document.body.classList.toggle("alto-contraste");
 
-//Alto contraste
+        // Acessibilidade para leitores de tela
+        const ativo = document.body.classList.contains("alto-contraste");
+        btnContraste.setAttribute("aria-pressed", ativo);
+    });
 
-btnContraste.addEventListener("Click",()=>{
-   document.bodyClassList.
- })
+    // Função para aumentar o texto
+    btnAumentar.addEventListener("click", () => {
+        if (tamanhoAtualFonte < 150) {
+            tamanhoAtualFonte += 10;
+            document.documentElement.style.fontSize = `${tamanhoAtualFonte}%`;
+        }
+    });
+
+    // Função para diminuir o texto
+    btnDiminuir.addEventListener("click", () => {
+        if (tamanhoAtualFonte > 90) {
+            tamanhoAtualFonte -= 10;
+            document.documentElement.style.fontSize = `${tamanhoAtualFonte}%`;
+        }
+    });
+});
